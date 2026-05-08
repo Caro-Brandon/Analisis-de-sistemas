@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+ body {
+      background: url('./img/index/2.jpg') no-repeat center;
+      background-size: cover;
+      height: 100vh;
+      width: 100vw;
+     }
+
+/*temarios css*/
+.card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  height: 120px;
+  border-radius: 16px;
+
+  background: linear-gradient(145deg, #020617, #0f172a);
+  color: #e5e7eb;
+  font-weight: 600;
+  text-decoration: none;
+
+  border: 1px solid rgba(30, 58, 138, 0.3);
+
+  transition: all 0.3s ease;
+
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
+}
+
+ .card:hover {
+  transform: translateY(-5px) scale(1.03);
+  background: linear-gradient(145deg, #020617, #1e3a8a);
+  color: white;
+
+  box-shadow:
+    0 20px 40px rgba(0, 0, 0, 0.8),
+    0 0 15px rgba(30, 58, 138, 0.4);
+}
+
+ .card:active {
+  transform: scale(0.97);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.6);
+}
